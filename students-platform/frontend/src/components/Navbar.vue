@@ -1,11 +1,18 @@
-<script setup lang="ts">
-
-</script>
-
 <template>
-
+  <nav class="bg-white shadow-md py-4 border-b border-custom-grayBorder">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="flex justify-start space-x-8">
+        <a href="/" class="text-custom-textDark hover:text-primary-blue font-sans font-medium">Home</a>
+        <a href="/login" class="text-custom-textDark hover:text-primary-blue font-sans font-medium">Login</a>
+        <a href="/register" class="text-custom-textDark hover:text-primary-blue font-sans font-medium">Register</a>
+        <a href="/dashboard" class="text-custom-textDark hover:text-primary-blue font-sans font-medium">Dashboard</a>
+      </div>
+    </div>
+  </nav>
 </template>
 
-<style scoped>
-
-</style>
+<script>
+export default {
+  name: 'Navbar'
+}
+</script>
